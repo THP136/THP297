@@ -1,9 +1,9 @@
-  ```javascript
+```javascript
 console.log("Hi 👋, I'm Phu");
 ```
 <p>👩‍💻 Software Engineering Student | 🇻🇳 Vietnam </br>💡 Passionate about problem-solving, strong using data structures and algorithms skills. </br>🤝 Thrives in collaborative team environments; effective communication is a key strength.</br>💪 Excited about tackling complex problems and implementing effective solutions. </br>💻 Specializes in JavaScript (ReactJS, NextJS, Nodejs) and Python (Django, Flask) for full-stack proficiency.
 
-- 🔭 I’m currently working on **python and javascript.**
+- 🔭 I'm currently working on **python and javascript.**
 
 - 👨‍💻 Some of my persional projects when I first begin programming journey: [https://projects-five-phi.vercel.app/](https://projects-five-phi.vercel.app/)
 
@@ -18,7 +18,7 @@ console.log("Hi 👋, I'm Phu");
 </p>
 
 <h3 align="left">Tech Stacks:</h3>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-around;>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-around;">
   
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/></a>
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/></a>
@@ -29,12 +29,12 @@ console.log("Hi 👋, I'm Phu");
   <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="50" height="50"/></a>
   <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="50" height="50"/> </a>
 
- </div>
+</div>
 
-<div style="display: flex; flex-wrap: wrap; justify-content: space-around;>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-around;">
   
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="50" height="50"/> </a>
-  <a href="https://wwnexw.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="50" height="50"/></a>
+  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="50" height="50"/></a>
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="50" height="50"/></a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="50" height="50"/> </a>
   <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="50" height="50"/> </a>
@@ -42,8 +42,4 @@ console.log("Hi 👋, I'm Phu");
   <a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="50" height="50"/></a>
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="50" height="50"/></a>
 
-
-
- </div>
-
-
+</div>
