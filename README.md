@@ -2,7 +2,7 @@
 console.log("Hi 👋, I'm Phu");
 ```
 
-> 📌 **Note:** This is an archived profile from 2023. Skills and projects may not reflect my current level.
+> 📌 **Archived profile 2023.**
 <p>👩‍💻 Software Engineering Student | 🇻🇳 Vietnam </br>💡 Passionate about problem-solving, strong using data structures and algorithms skills. </br>🤝 Thrives in collaborative team environments; effective communication is a key strength.</br>💪 Excited about tackling complex problems and implementing effective solutions. </br>💻 Specializes in JavaScript (ReactJS, NextJS, Nodejs) and Python (Django, Flask) for full-stack proficiency.
 
 - 🔭 I'm currently working on **python and javascript.**
